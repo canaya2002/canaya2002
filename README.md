@@ -39,7 +39,11 @@ carlos = {
         "Workflow automation, Applied AI / LLMs & ERP/API integrations",
         "Technical SEO & high-conversion web architecture",
     ],
-    "how_we_operate": "Engineering firm with a multidisciplinary team, direct CEO involvement from diagnosis to production, and dedicated human account management.",
+    "how_we_operate": [
+        "Engineering firm backed by a multidisciplinary team",
+        "Direct CEO involvement from diagnosis to production",
+        "Dedicated human account management — same standard for SMB & enterprise",
+    ],
 }
 ```
 
@@ -71,12 +75,12 @@ carlos = {
 ### GitHub Metrics
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=canaya2002&show_icons=true&bg_color=0B0F1A&title_color=5B7CFF&icon_color=7C5CFF&text_color=E2E8F0&border_color=1E293B&rank_icon=github" alt="Carlos Anaya Ruiz GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=canaya2002&layout=compact&bg_color=0B0F1A&title_color=5B7CFF&text_color=E2E8F0&border_color=1E293B" alt="Top Languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=canaya2002&show_icons=true&disable_animations=true&bg_color=0B0F1A&title_color=5B7CFF&icon_color=7C5CFF&text_color=E2E8F0&border_color=1E293B&rank_icon=github" alt="Carlos Anaya Ruiz GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=canaya2002&layout=compact&disable_animations=true&bg_color=0B0F1A&title_color=5B7CFF&text_color=E2E8F0&border_color=1E293B" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img height="175" src="https://streak-stats.demolab.com?user=canaya2002&background=0B0F1A&ring=4F6DFF&fire=7C5CFF&currStreakLabel=E2E8F0&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&stroke=1E293B" alt="GitHub Streak" />
+  <img height="175" src="https://streak-stats.demolab.com?user=canaya2002&theme=tokyonight&background=0B0F1A&border=1E293B&ring=4F6DFF&fire=7C5CFF&currStreakLabel=E2E8F0&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&stroke=1E293B" alt="GitHub Streak" />
 </p>
 
 ---
