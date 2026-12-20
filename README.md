@@ -67,7 +67,6 @@ carlos = {
 | :--- | :---: | :--- |
 | [**`cfdi-mx`**](https://github.com/canaya2002/cfdi-mx) | `Python` | Zero-dependency Python library & CLI to parse, validate, and export Mexican SAT CFDI 4.0 XML invoices to JSON and CSV. |
 | [**`carlosanayaruiz`**](https://github.com/canaya2002/carlosanayaruiz) | `TypeScript` `Next.js` | Production website of [carlosanayaruiz.com](https://www.carlosanayaruiz.com/es): custom software, automation, applied AI, and technical SEO. |
-| [**`carlos-anaya-ruiz-linktree`**](https://github.com/canaya2002/carlos-anaya-ruiz-linktree) | `TypeScript` | Custom self-hosted Linktree alternative for site, blog, and social channels. |
 | [**`carlosanayaweb`**](https://github.com/canaya2002/carlosanayaweb) | `TypeScript` | Web development & technical SEO platform for [carlosanayaweb.com](https://carlosanayaweb.com). |
 
 ---
