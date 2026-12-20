@@ -19,7 +19,7 @@
   <a href="https://www.linkedin.com/in/carlos-anaya-ruiz-732abb249"><img src="https://img.shields.io/badge/LinkedIn-Carlos_Anaya_Ruiz-0B0F1A?style=for-the-badge&logo=linkedin&logoColor=4F6DFF" alt="LinkedIn" /></a>
   <a href="https://x.com/CarlosAnayaRuiz"><img src="https://img.shields.io/badge/X-@CarlosAnayaRuiz-0B0F1A?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://www.instagram.com/carlosanayadev"><img src="https://img.shields.io/badge/Instagram-@carlosanayadev-0B0F1A?style=for-the-badge&logo=instagram&logoColor=E1306C" alt="Instagram" /></a>
-  <a href="https://www.tiktok.com/@carlosanayaruiz"><img src="https://img.shields.io/badge/TikTok-@carlosanayaruiz-0B0F1A?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+  <a href="https://www.tiktok.com/@carlosanayadev"><img src="https://img.shields.io/badge/TikTok-@carlosanayadev-0B0F1A?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
 </p>
 
 ---
