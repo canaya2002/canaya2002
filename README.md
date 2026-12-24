@@ -20,6 +20,11 @@
   <a href="https://x.com/CarlosAnayaRuiz"><img src="https://img.shields.io/badge/X-@CarlosAnayaRuiz-0B0F1A?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://www.instagram.com/carlosanayadev"><img src="https://img.shields.io/badge/Instagram-@carlosanayadev-0B0F1A?style=for-the-badge&logo=instagram&logoColor=E1306C" alt="Instagram" /></a>
   <a href="https://www.tiktok.com/@carlosanayadev"><img src="https://img.shields.io/badge/TikTok-@carlosanayadev-0B0F1A?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+  <br />
+  <a href="https://www.linkedin.com/company/carlos-anaya-ruiz"><img src="https://img.shields.io/badge/LinkedIn-Empresa-0B0F1A?style=for-the-badge&logo=linkedin&logoColor=4F6DFF" alt="LinkedIn empresa" /></a>
+  <a href="https://www.facebook.com/carlosanayasr"><img src="https://img.shields.io/badge/Facebook-carlosanayasr-0B0F1A?style=for-the-badge&logo=facebook&logoColor=4F6DFF" alt="Facebook" /></a>
+  <a href="https://medium.com/@carlosanayaruiz"><img src="https://img.shields.io/badge/Medium-@carlosanayaruiz-0B0F1A?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://www.carlosanayaruiz.com/es/enlaces?src=gh"><img src="https://img.shields.io/badge/Links-Todas_mis_redes-1E3AFF?style=for-the-badge" alt="Todos mis enlaces" /></a>
 </p>
 
 ---
