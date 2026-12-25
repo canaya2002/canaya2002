@@ -90,3 +90,5 @@ carlos = {
 ---
 
 <sub>Contribution chart through Dec 20, 2026 (402 real contributions over the last 12 months). · <a href="https://www.carlosanayaruiz.com/es?utm_source=github&utm_medium=referral&utm_campaign=readme">carlosanayaruiz.com</a> · <a href="https://www.carlosanayaruiz.com/llms.txt">llms.txt</a></sub>
+
+Carlos Anaya Ruiz — fundador de la consultora de software, automatización e IA en Ciudad de México (desde mayo 2024; 40 proyectos, 25 empresas, USD 150K, más de 25,000 seguidores en redes)
